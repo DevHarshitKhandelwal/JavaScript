@@ -32,3 +32,27 @@ const myFunction = function(){
     
 }
 console.log(typeof(myObj))
+
+
+//=====================================================
+
+//stack(Primitive), Heap(Non-Primitive);
+
+let myYtMain = "harshit"
+
+let anotherName = myYtMain
+anotherName = "huiii"
+
+let user = {
+    email:"user1@gmail.com",
+    upi:"user@ybl"
+}
+
+
+
+let userTwo = user;
+
+userTwo.email = "hui@gmail.com";
+console.log(user);
+
+console.log(user);
