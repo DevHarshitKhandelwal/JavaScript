@@ -26,6 +26,33 @@ function loginUserMessage(username="Harshit"){
     return `${username} just logged in`
 }
 
-console.log(loginUserMessage("Harshit"))
-console.log(loginUserMessage())
+// console.log(loginUserMessage("Harshit"))
+// console.log(loginUserMessage())
 
+function calculateCartPrice(...num1){
+
+    return num1;
+}
+
+// console.log(calculateCartPrice(200,400,500,600,300))
+
+const user = {
+    username :"Harshit",
+    price:199
+}
+
+function handleObject(anyobject){
+    console.log(`Username: ${anyobject.username} and price is ${anyobject.price}`)
+}  
+// handleObject(user)
+handleObject({
+    username:"Vinit",
+    price:399
+})
+
+const myNewArray = [200,400,24900]
+
+function returnSecondValue(getArray){
+    return getArray[1]
+}
+console.log(returnSecondValue(myNewArray))
