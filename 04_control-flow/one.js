@@ -45,8 +45,14 @@ const balance = 1000
 // }
 
 // if(loggedInFromEmail && loggedInFromGoogle){
+//     console.log("User Logged In From Both Email and Google")
+// }
+
+// if(loggedInFromEmail || loggedInFromGoogle){
 //     console.log("User Logged In")
 // }
+
+
 
 
 
