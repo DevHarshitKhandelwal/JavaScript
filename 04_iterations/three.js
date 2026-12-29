@@ -31,6 +31,7 @@ const myObject={
     'game1':'NFS',
     'game2':'SpiderMan'
 }
-for(const [key,values] of myObject){
-    console.log(key, ':-', values)
-}
+// for(const [key,values] of myObject){
+//     console.log(key, ':-', values)
+// }
+
